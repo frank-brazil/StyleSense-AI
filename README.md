@@ -28,9 +28,18 @@ SIA identifies policy keywords and product filters, then retrieves candidates fr
 | `docs/` | PDF report, test report and demo script |
 | `screenshots/` | Browser-generated screenshots |
 
-### Run on Windows 11
+### Getting started (from GitHub)
 
-Open this project in VS Code and run the following in PowerShell using Python 3.13.
+You need Python 3.13 and Git installed. On Windows 11, open PowerShell and run the following from the folder where you want the project:
+
+```powershell
+git clone https://github.com/frank-brazil/StyleSense-AI.git
+cd StyleSense-AI
+```
+
+Alternatively, on the GitHub repository page click **Code → Download ZIP**, extract it, and open that folder in VS Code.
+
+Then create a virtual environment, install the dependencies and start the app:
 
 ```powershell
 python -m venv .venv
@@ -39,7 +48,7 @@ if (!(Test-Path .env)) { Copy-Item .env.example .env }
 .\.venv\Scripts\python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000 --no-access-log
 ```
 
-Open [the storefront](http://127.0.0.1:8000) or [API documentation](http://127.0.0.1:8000/docs). Use **Ask SIA** on any page. Leaving the API key blank enables offline demonstration mode.
+Open [the storefront](http://127.0.0.1:8000) or [API documentation](http://127.0.0.1:8000/docs). Use **Ask SIA** on any page. Leaving the API key blank enables offline demonstration mode. Stop the server with `Ctrl+C`, and activate the virtual environment in later sessions with `.\.venv\Scripts\Activate.ps1`.
 
 ### Configure Groq
 
