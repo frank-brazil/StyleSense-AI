@@ -1,0 +1,57 @@
+{
+  "catalogue": [
+    "What products do you sell?",
+    "We sell clothing for women, men and kids, including shirts, T-shirts, jeans, trousers, hoodies, jackets, dresses, sarees, jumpsuits, tailoring, festive wear, sleepwear, rainwear and swimwear.",
+    "हम महिलाओं, पुरुषों और बच्चों के कपड़े बेचते हैं, जैसे शर्ट, जीन्स, ड्रेस, जैकेट और कुर्ते। हमारे पास साड़ियाँ, जंपसूट, रेनकोट, स्विमवियर और त्योहारों के कपड़े भी हैं।"
+  ],
+  "shipping": [
+    "How much is shipping and how long does delivery take?",
+    "We deliver within India in 3–7 business days. Shipping costs ₹79 below ₹1,499 and is free from ₹1,499.",
+    "भारत में डिलीवरी में 3–7 कार्यदिवस लगते हैं। ₹1,499 से कम के ऑर्डर का शुल्क ₹79 है। इससे ऊपर शिपिंग मुफ़्त है।"
+  ],
+  "returns": [
+    "What is your return policy?",
+    "Request a return within 14 days of delivery. Items must be unworn, unwashed and have their original tags.",
+    "डिलीवरी के 14 दिनों के अंदर रिटर्न का अनुरोध करें। कपड़े बिना पहने, बिना धोए और मूल टैग के साथ होने चाहिए।"
+  ],
+  "refund": [
+    "When will I get a refund?",
+    "Refunds are initiated within 5–7 business days after inspection. Prepaid refunds use the original payment method. Support arranges COD refunds by bank transfer.",
+    "जाँच के बाद 5–7 कार्यदिवसों में रिफंड शुरू किया जाता है।"
+  ],
+  "exchange": [
+    "Can I exchange my product?",
+    "Request one size exchange within 14 days of delivery, subject to stock. Keep the item unworn, unwashed and tagged.",
+    "डिलीवरी के 14 दिनों में स्टॉक उपलब्ध होने पर एक बार साइज़ एक्सचेंज कर सकते हैं।"
+  ],
+  "payment": [
+    "Is cash on delivery available?",
+    "The fictional store accepts UPI, cards and cash on delivery on eligible Indian PIN codes. Website checkout is a simulation and collects no payment.",
+    "योग्य भारतीय पिन कोड पर कैश ऑन डिलीवरी उपलब्ध है। वेबसाइट चेकआउट केवल डेमो है।"
+  ],
+  "discounts": [
+    "What discounts are available?",
+    "Current markdowns are listed on individual product pages. There are no active storewide coupon codes.",
+    "मौजूदा छूट हर प्रोडक्ट पेज पर दिखाई गई है। अभी कोई स्टोर कूपन नहीं है।"
+  ],
+  "support": [
+    "How can I contact support?",
+    "Email support@stylesense.example, Monday–Saturday, 10 a.m.–6 p.m. IST. This is a fictional demo address.",
+    "सोमवार से शनिवार, सुबह 10 से शाम 6 बजे IST तक support@stylesense.example पर संपर्क करें। यह एक डेमो पता है।"
+  ],
+  "cancellation": [
+    "Can I cancel my order?",
+    "Contact support before dispatch to request cancellation. After dispatch, eligible items can be returned after delivery.",
+    "ऑर्डर भेजे जाने से पहले रद्द करने के लिए सपोर्ट से संपर्क करें।"
+  ],
+  "sizes": [
+    "How do I choose a size?",
+    "Adult top chest sizes in inches are XS 32–34, S 34–36, M 36–38, L 38–40 and XL 40–42. Adult jeans list waist inches. Kids sizes list age bands.",
+    "वयस्क टॉप के साइज़ छाती के इंच पर आधारित हैं। जीन्स के साइज़ कमर के इंच हैं। बच्चों के साइज़ उम्र के अनुसार हैं।"
+  ],
+  "privacy": [
+    "What data is stored?",
+    "Cart and wishlist are stored in this browser. SIA keeps the latest 20 turns per private browser session. Clear chat to delete them. Live mode sends relevant questions to Groq. Demo checkout takes no payment or personal details.",
+    "कार्ट और विशलिस्ट ब्राउज़र में हैं। चैट साफ़ करने पर उसके संदेश मिट जाते हैं। लाइव मोड में सवाल Groq को भेजे जा सकते हैं।"
+  ]
+}

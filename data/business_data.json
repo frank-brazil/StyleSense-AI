@@ -1,0 +1,13 @@
+{
+  "company": {
+    "name": "STYLESENSE",
+    "tagline": "Wear Your Personality.",
+    "about": "An independent fictional Indian fashion label for expressive, everyday wardrobes."
+  },
+  "products_file": "products.json",
+  "faqs_file": "faqs.json",
+  "shipping": {
+    "charge": 79,
+    "free_from": 1499
+  }
+}

@@ -1,0 +1,3828 @@
+[
+  {
+    "id": "SS-101",
+    "name": "Oxford Shirt",
+    "category": "Men",
+    "type": "Shirt",
+    "description": "The Oxford Shirt is part of our men collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/men/1.jpg",
+    "price": 899,
+    "original_price": 1199,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton blend",
+    "stock": 4,
+    "new_arrival": true,
+    "best_seller": true
+  },
+  {
+    "id": "SS-102",
+    "name": "Linen Shirt",
+    "category": "Men",
+    "type": "Shirt",
+    "description": "The Linen Shirt is part of our men collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/men/2.jpg",
+    "price": 1199,
+    "original_price": 1599,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton blend",
+    "stock": 5,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-103",
+    "name": "Checked Shirt",
+    "category": "Men",
+    "type": "Shirt",
+    "description": "The Checked Shirt is part of our men collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/men/3.jpg",
+    "price": 799,
+    "original_price": 1299,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton blend",
+    "stock": 6,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-104",
+    "name": "Poplin Shirt",
+    "category": "Men",
+    "type": "Shirt",
+    "description": "The Poplin Shirt is part of our men collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/men/4.jpg",
+    "price": 999,
+    "original_price": 1599,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton blend",
+    "stock": 7,
+    "new_arrival": true,
+    "best_seller": false
+  },
+  {
+    "id": "SS-105",
+    "name": "Crew Neck T-shirt",
+    "category": "Men",
+    "type": "T-shirt",
+    "description": "The Crew Neck T-shirt is part of our men collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/men/5.jpg",
+    "price": 699,
+    "original_price": 999,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton blend",
+    "stock": 8,
+    "new_arrival": false,
+    "best_seller": true
+  },
+  {
+    "id": "SS-106",
+    "name": "Heavyweight T-shirt",
+    "category": "Men",
+    "type": "T-shirt",
+    "description": "The Heavyweight T-shirt is part of our men collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/men/6.jpg",
+    "price": 1099,
+    "original_price": 1499,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton blend",
+    "stock": 9,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-107",
+    "name": "Striped T-shirt",
+    "category": "Men",
+    "type": "T-shirt",
+    "description": "The Striped T-shirt is part of our men collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/men/7.jpg",
+    "price": 749,
+    "original_price": 1249,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton blend",
+    "stock": 10,
+    "new_arrival": true,
+    "best_seller": false
+  },
+  {
+    "id": "SS-108",
+    "name": "Polo T-shirt",
+    "category": "Men",
+    "type": "T-shirt",
+    "description": "The Polo T-shirt is part of our men collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/men/8.jpg",
+    "price": 1299,
+    "original_price": 1899,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton blend",
+    "stock": 11,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-109",
+    "name": "Straight Jeans",
+    "category": "Men",
+    "type": "Jeans",
+    "description": "The Straight Jeans is part of our men collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/men/9.jpg",
+    "price": 1499,
+    "original_price": 1799,
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "98% cotton, 2% elastane",
+    "stock": 12,
+    "new_arrival": false,
+    "best_seller": true
+  },
+  {
+    "id": "SS-110",
+    "name": "Tapered Jeans",
+    "category": "Men",
+    "type": "Jeans",
+    "description": "The Tapered Jeans is part of our men collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/men/10.jpg",
+    "price": 999,
+    "original_price": 1399,
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "98% cotton, 2% elastane",
+    "stock": 4,
+    "new_arrival": true,
+    "best_seller": false
+  },
+  {
+    "id": "SS-111",
+    "name": "Selvedge Jeans",
+    "category": "Men",
+    "type": "Jeans",
+    "description": "The Selvedge Jeans is part of our men collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/men/11.jpg",
+    "price": 1599,
+    "original_price": 2099,
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "98% cotton, 2% elastane",
+    "stock": 5,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-112",
+    "name": "Chino Trousers",
+    "category": "Men",
+    "type": "Trousers",
+    "description": "The Chino Trousers is part of our men collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/men/12.jpg",
+    "price": 1399,
+    "original_price": 1999,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton blend",
+    "stock": 6,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-113",
+    "name": "Pleated Trousers",
+    "category": "Men",
+    "type": "Trousers",
+    "description": "The Pleated Trousers is part of our men collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/men/13.jpg",
+    "price": 1299,
+    "original_price": 1599,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton blend",
+    "stock": 7,
+    "new_arrival": true,
+    "best_seller": true
+  },
+  {
+    "id": "SS-114",
+    "name": "Cargo Trousers",
+    "category": "Men",
+    "type": "Trousers",
+    "description": "The Cargo Trousers is part of our men collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/men/14.jpg",
+    "price": 1799,
+    "original_price": 2199,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton blend",
+    "stock": 8,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-115",
+    "name": "Fleece Hoodie",
+    "category": "Men",
+    "type": "Hoodie",
+    "description": "The Fleece Hoodie is part of our men collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/men/15.jpg",
+    "price": 1199,
+    "original_price": 1699,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton fleece",
+    "stock": 9,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-116",
+    "name": "Zip Hoodie",
+    "category": "Men",
+    "type": "Hoodie",
+    "description": "The Zip Hoodie is part of our men collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/men/16.jpg",
+    "price": 1599,
+    "original_price": 2199,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton fleece",
+    "stock": 10,
+    "new_arrival": true,
+    "best_seller": false
+  },
+  {
+    "id": "SS-117",
+    "name": "Canvas Jacket",
+    "category": "Men",
+    "type": "Jacket",
+    "description": "The Canvas Jacket is part of our men collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/men/17.jpg",
+    "price": 1999,
+    "original_price": 2299,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton blend",
+    "stock": 11,
+    "new_arrival": false,
+    "best_seller": true
+  },
+  {
+    "id": "SS-118",
+    "name": "Denim Jacket",
+    "category": "Men",
+    "type": "Jacket",
+    "description": "The Denim Jacket is part of our men collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/men/18.jpg",
+    "price": 1799,
+    "original_price": 2199,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton blend",
+    "stock": 12,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-119",
+    "name": "Quilted Winter Jacket",
+    "category": "Men",
+    "type": "Winter Jacket",
+    "description": "The Quilted Winter Jacket is part of our men collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/men/19.jpg",
+    "price": 2299,
+    "original_price": 2799,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Polyester shell and lining",
+    "stock": 0,
+    "new_arrival": true,
+    "best_seller": false
+  },
+  {
+    "id": "SS-120",
+    "name": "Cotton Kurta",
+    "category": "Men",
+    "type": "Kurta",
+    "description": "The Cotton Kurta is part of our men collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/men/20.jpg",
+    "price": 899,
+    "original_price": 1499,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton blend",
+    "stock": 5,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-201",
+    "name": "Poplin Shirt",
+    "category": "Women",
+    "type": "Shirt",
+    "description": "The Poplin Shirt is part of our women collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/women/1.jpg",
+    "price": 899,
+    "original_price": 1199,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton blend",
+    "stock": 4,
+    "new_arrival": true,
+    "best_seller": true
+  },
+  {
+    "id": "SS-202",
+    "name": "Satin Shirt",
+    "category": "Women",
+    "type": "Shirt",
+    "description": "The Satin Shirt is part of our women collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/women/2.jpg",
+    "price": 1199,
+    "original_price": 1599,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton blend",
+    "stock": 5,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-203",
+    "name": "Ribbed T-shirt",
+    "category": "Women",
+    "type": "T-shirt",
+    "description": "The Ribbed T-shirt is part of our women collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/women/3.jpg",
+    "price": 799,
+    "original_price": 1299,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton blend",
+    "stock": 6,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-204",
+    "name": "Boxy T-shirt",
+    "category": "Women",
+    "type": "T-shirt",
+    "description": "The Boxy T-shirt is part of our women collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/women/4.jpg",
+    "price": 999,
+    "original_price": 1599,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton blend",
+    "stock": 7,
+    "new_arrival": true,
+    "best_seller": false
+  },
+  {
+    "id": "SS-205",
+    "name": "Wide Leg Jeans",
+    "category": "Women",
+    "type": "Jeans",
+    "description": "The Wide Leg Jeans is part of our women collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/women/5.jpg",
+    "price": 699,
+    "original_price": 999,
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "98% cotton, 2% elastane",
+    "stock": 8,
+    "new_arrival": false,
+    "best_seller": true
+  },
+  {
+    "id": "SS-206",
+    "name": "Straight Jeans",
+    "category": "Women",
+    "type": "Jeans",
+    "description": "The Straight Jeans is part of our women collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/women/6.jpg",
+    "price": 1099,
+    "original_price": 1499,
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "98% cotton, 2% elastane",
+    "stock": 9,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-207",
+    "name": "Pleated Trousers",
+    "category": "Women",
+    "type": "Trousers",
+    "description": "The Pleated Trousers is part of our women collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/women/7.jpg",
+    "price": 749,
+    "original_price": 1249,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton blend",
+    "stock": 10,
+    "new_arrival": true,
+    "best_seller": false
+  },
+  {
+    "id": "SS-208",
+    "name": "Linen Trousers",
+    "category": "Women",
+    "type": "Trousers",
+    "description": "The Linen Trousers is part of our women collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/women/8.jpg",
+    "price": 1299,
+    "original_price": 1899,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton blend",
+    "stock": 11,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-209",
+    "name": "Fleece Hoodie",
+    "category": "Women",
+    "type": "Hoodie",
+    "description": "The Fleece Hoodie is part of our women collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/women/9.jpg",
+    "price": 1499,
+    "original_price": 1799,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton fleece",
+    "stock": 12,
+    "new_arrival": false,
+    "best_seller": true
+  },
+  {
+    "id": "SS-210",
+    "name": "Cropped Hoodie",
+    "category": "Women",
+    "type": "Hoodie",
+    "description": "The Cropped Hoodie is part of our women collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/women/10.jpg",
+    "price": 999,
+    "original_price": 1399,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton fleece",
+    "stock": 4,
+    "new_arrival": true,
+    "best_seller": false
+  },
+  {
+    "id": "SS-211",
+    "name": "Denim Jacket",
+    "category": "Women",
+    "type": "Jacket",
+    "description": "The Denim Jacket is part of our women collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/women/11.jpg",
+    "price": 1599,
+    "original_price": 2099,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton blend",
+    "stock": 5,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-212",
+    "name": "Quilted Winter Jacket",
+    "category": "Women",
+    "type": "Winter Jacket",
+    "description": "The Quilted Winter Jacket is part of our women collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/women/12.jpg",
+    "price": 1399,
+    "original_price": 1999,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Polyester shell and lining",
+    "stock": 6,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-213",
+    "name": "Midi Dress",
+    "category": "Women",
+    "type": "Dress",
+    "description": "The Midi Dress is part of our women collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/women/13.jpg",
+    "price": 1299,
+    "original_price": 1599,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton blend",
+    "stock": 7,
+    "new_arrival": true,
+    "best_seller": true
+  },
+  {
+    "id": "SS-214",
+    "name": "Wrap Dress",
+    "category": "Women",
+    "type": "Dress",
+    "description": "The Wrap Dress is part of our women collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/women/14.jpg",
+    "price": 1799,
+    "original_price": 2199,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton blend",
+    "stock": 8,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-215",
+    "name": "Ribbed Dress",
+    "category": "Women",
+    "type": "Dress",
+    "description": "The Ribbed Dress is part of our women collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/women/15.jpg",
+    "price": 1199,
+    "original_price": 1699,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton blend",
+    "stock": 9,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-216",
+    "name": "Linen Dress",
+    "category": "Women",
+    "type": "Dress",
+    "description": "The Linen Dress is part of our women collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/women/16.jpg",
+    "price": 1599,
+    "original_price": 2199,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton blend",
+    "stock": 10,
+    "new_arrival": true,
+    "best_seller": false
+  },
+  {
+    "id": "SS-217",
+    "name": "Printed Kurta",
+    "category": "Women",
+    "type": "Kurta",
+    "description": "The Printed Kurta is part of our women collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/women/17.jpg",
+    "price": 1999,
+    "original_price": 2299,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton blend",
+    "stock": 11,
+    "new_arrival": false,
+    "best_seller": true
+  },
+  {
+    "id": "SS-218",
+    "name": "Festive Kurta Set",
+    "category": "Women",
+    "type": "Kurta",
+    "description": "The Festive Kurta Set is part of our women collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/women/18.jpg",
+    "price": 1799,
+    "original_price": 2199,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton blend",
+    "stock": 12,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-219",
+    "name": "Wool Blend Cardigan",
+    "category": "Women",
+    "type": "Casual wear",
+    "description": "The Wool Blend Cardigan is part of our women collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/women/19.jpg",
+    "price": 2299,
+    "original_price": 2799,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton blend",
+    "stock": 0,
+    "new_arrival": true,
+    "best_seller": false
+  },
+  {
+    "id": "SS-220",
+    "name": "Cotton Co-ord",
+    "category": "Women",
+    "type": "Casual wear",
+    "description": "The Cotton Co-ord is part of our women collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/women/20.jpg",
+    "price": 899,
+    "original_price": 1499,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton blend",
+    "stock": 5,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-301",
+    "name": "Schoolday Shirt",
+    "category": "Kids",
+    "type": "Shirt",
+    "description": "The Schoolday Shirt is part of our kids collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/kids/1.jpg",
+    "price": 699,
+    "original_price": 999,
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton blend",
+    "stock": 4,
+    "new_arrival": true,
+    "best_seller": true
+  },
+  {
+    "id": "SS-302",
+    "name": "Weekend Shirt",
+    "category": "Kids",
+    "type": "Shirt",
+    "description": "The Weekend Shirt is part of our kids collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/kids/2.jpg",
+    "price": 999,
+    "original_price": 1399,
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton blend",
+    "stock": 5,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-303",
+    "name": "Graphic T-shirt",
+    "category": "Kids",
+    "type": "T-shirt",
+    "description": "The Graphic T-shirt is part of our kids collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/kids/3.jpg",
+    "price": 599,
+    "original_price": 1099,
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton blend",
+    "stock": 6,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-304",
+    "name": "Stripe T-shirt",
+    "category": "Kids",
+    "type": "T-shirt",
+    "description": "The Stripe T-shirt is part of our kids collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/kids/4.jpg",
+    "price": 799,
+    "original_price": 1399,
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton blend",
+    "stock": 7,
+    "new_arrival": true,
+    "best_seller": false
+  },
+  {
+    "id": "SS-305",
+    "name": "Pocket T-shirt",
+    "category": "Kids",
+    "type": "T-shirt",
+    "description": "The Pocket T-shirt is part of our kids collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/kids/5.jpg",
+    "price": 499,
+    "original_price": 799,
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton blend",
+    "stock": 8,
+    "new_arrival": false,
+    "best_seller": true
+  },
+  {
+    "id": "SS-306",
+    "name": "Stretch Jeans",
+    "category": "Kids",
+    "type": "Jeans",
+    "description": "The Stretch Jeans is part of our kids collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/kids/6.jpg",
+    "price": 899,
+    "original_price": 1299,
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "98% cotton, 2% elastane",
+    "stock": 9,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-307",
+    "name": "Pull-on Jeans",
+    "category": "Kids",
+    "type": "Jeans",
+    "description": "The Pull-on Jeans is part of our kids collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/kids/7.jpg",
+    "price": 549,
+    "original_price": 1049,
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "98% cotton, 2% elastane",
+    "stock": 10,
+    "new_arrival": true,
+    "best_seller": false
+  },
+  {
+    "id": "SS-308",
+    "name": "Cargo Trousers",
+    "category": "Kids",
+    "type": "Trousers",
+    "description": "The Cargo Trousers is part of our kids collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/kids/8.jpg",
+    "price": 1099,
+    "original_price": 1699,
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton blend",
+    "stock": 11,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-309",
+    "name": "Jogger Trousers",
+    "category": "Kids",
+    "type": "Trousers",
+    "description": "The Jogger Trousers is part of our kids collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/kids/9.jpg",
+    "price": 1299,
+    "original_price": 1599,
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton blend",
+    "stock": 12,
+    "new_arrival": false,
+    "best_seller": true
+  },
+  {
+    "id": "SS-310",
+    "name": "Dinosaur Hoodie",
+    "category": "Kids",
+    "type": "Hoodie",
+    "description": "The Dinosaur Hoodie is part of our kids collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/kids/10.jpg",
+    "price": 799,
+    "original_price": 1199,
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton fleece",
+    "stock": 4,
+    "new_arrival": true,
+    "best_seller": false
+  },
+  {
+    "id": "SS-311",
+    "name": "Zip Hoodie",
+    "category": "Kids",
+    "type": "Hoodie",
+    "description": "The Zip Hoodie is part of our kids collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/kids/11.jpg",
+    "price": 1399,
+    "original_price": 1899,
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton fleece",
+    "stock": 5,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-312",
+    "name": "Denim Jacket",
+    "category": "Kids",
+    "type": "Jacket",
+    "description": "The Denim Jacket is part of our kids collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/kids/12.jpg",
+    "price": 1199,
+    "original_price": 1799,
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton blend",
+    "stock": 6,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-313",
+    "name": "Puffer Winter Jacket",
+    "category": "Kids",
+    "type": "Winter Jacket",
+    "description": "The Puffer Winter Jacket is part of our kids collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/kids/13.jpg",
+    "price": 1099,
+    "original_price": 1399,
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Polyester shell and lining",
+    "stock": 7,
+    "new_arrival": true,
+    "best_seller": true
+  },
+  {
+    "id": "SS-314",
+    "name": "Party Dress",
+    "category": "Kids",
+    "type": "Dress",
+    "description": "The Party Dress is part of our kids collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/kids/14.jpg",
+    "price": 1599,
+    "original_price": 1999,
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton blend",
+    "stock": 8,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-315",
+    "name": "Cotton Dress",
+    "category": "Kids",
+    "type": "Dress",
+    "description": "The Cotton Dress is part of our kids collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/kids/15.jpg",
+    "price": 999,
+    "original_price": 1499,
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton blend",
+    "stock": 9,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-316",
+    "name": "Tulle Dress",
+    "category": "Kids",
+    "type": "Dress",
+    "description": "The Tulle Dress is part of our kids collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/kids/16.jpg",
+    "price": 1399,
+    "original_price": 1999,
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton blend",
+    "stock": 10,
+    "new_arrival": true,
+    "best_seller": false
+  },
+  {
+    "id": "SS-317",
+    "name": "Mini Kurta Set",
+    "category": "Kids",
+    "type": "Kurta",
+    "description": "The Mini Kurta Set is part of our kids collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/kids/17.jpg",
+    "price": 1799,
+    "original_price": 2099,
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton blend",
+    "stock": 11,
+    "new_arrival": false,
+    "best_seller": true
+  },
+  {
+    "id": "SS-318",
+    "name": "Festive Kurta",
+    "category": "Kids",
+    "type": "Kurta",
+    "description": "The Festive Kurta is part of our kids collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/kids/18.jpg",
+    "price": 1599,
+    "original_price": 1999,
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton blend",
+    "stock": 12,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-319",
+    "name": "Fleece Sweatshirt",
+    "category": "Kids",
+    "type": "Casual wear",
+    "description": "The Fleece Sweatshirt is part of our kids collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/kids/19.jpg",
+    "price": 2099,
+    "original_price": 2599,
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "colours": [
+      "Black",
+      "Cream",
+      "Blue"
+    ],
+    "material": "Cotton blend",
+    "stock": 0,
+    "new_arrival": true,
+    "best_seller": false
+  },
+  {
+    "id": "SS-320",
+    "name": "Playday Co-ord",
+    "category": "Kids",
+    "type": "Casual wear",
+    "description": "The Playday Co-ord is part of our kids collection, designed for comfortable layering and easy movement.",
+    "image": "/assets/images/looks/kids/20.jpg",
+    "price": 699,
+    "original_price": 1299,
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "colours": [
+      "Navy",
+      "White",
+      "Olive"
+    ],
+    "material": "Cotton blend",
+    "stock": 5,
+    "new_arrival": false,
+    "best_seller": false
+  },
+  {
+    "id": "SS-121",
+    "name": "Utility Twill Overshirt",
+    "type": "Overshirt",
+    "material": "Cotton twill",
+    "price": 1499,
+    "original_price": 1899,
+    "description": "Patch pockets and a straight cut make this twill layer easy to wear over a tee.",
+    "colours": [
+      "Olive",
+      "Stone"
+    ],
+    "category": "Men",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 5,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/edits/1.jpg"
+  },
+  {
+    "id": "SS-122",
+    "name": "Charcoal Tailored Blazer",
+    "type": "Blazer",
+    "material": "Viscose-polyester blend",
+    "price": 2999,
+    "original_price": 3399,
+    "description": "A single-breasted blazer with notch lapels and a lightly structured shoulder.",
+    "colours": [
+      "Charcoal",
+      "Navy"
+    ],
+    "category": "Men",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 6,
+    "new_arrival": true,
+    "best_seller": true,
+    "image": "/assets/images/edits/2.jpg"
+  },
+  {
+    "id": "SS-123",
+    "name": "Sand Nehru Jacket",
+    "type": "Nehru Jacket",
+    "material": "Cotton silk blend",
+    "price": 1999,
+    "original_price": 2399,
+    "description": "A sleeveless festive layer with a mandarin collar and covered buttons.",
+    "colours": [
+      "Sand",
+      "Ivory"
+    ],
+    "category": "Men",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 7,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/edits/3.jpg"
+  },
+  {
+    "id": "SS-124",
+    "name": "Tapered Knit Joggers",
+    "type": "Joggers",
+    "material": "Cotton fleece",
+    "price": 1099,
+    "original_price": 1499,
+    "description": "Tapered cuffs, a soft fleece interior and an adjustable drawstring waist.",
+    "colours": [
+      "Black",
+      "Grey"
+    ],
+    "category": "Men",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 8,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/edits/4.jpg"
+  },
+  {
+    "id": "SS-125",
+    "name": "Weekend Linen Shorts",
+    "type": "Shorts",
+    "material": "Linen-cotton blend",
+    "price": 999,
+    "original_price": 1399,
+    "description": "Airy knee-length shorts with side pockets and a relaxed waistband.",
+    "colours": [
+      "Sand",
+      "Olive"
+    ],
+    "category": "Men",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 9,
+    "new_arrival": false,
+    "best_seller": true,
+    "image": "/assets/images/edits/5.jpg"
+  },
+  {
+    "id": "SS-126",
+    "name": "Rust Cable-Knit Sweater",
+    "type": "Sweater",
+    "material": "Wool-acrylic blend",
+    "price": 1699,
+    "original_price": 2099,
+    "description": "A crew-neck sweater with raised cable stitching for cooler days.",
+    "colours": [
+      "Rust",
+      "Cream"
+    ],
+    "category": "Men",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 10,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/edits/6.jpg"
+  },
+  {
+    "id": "SS-221",
+    "name": "Wide-Leg Halter Jumpsuit",
+    "type": "Jumpsuit",
+    "material": "Viscose crepe",
+    "price": 1899,
+    "original_price": 2299,
+    "description": "A fitted halter bodice opens into a wide leg for easy movement.",
+    "colours": [
+      "Black",
+      "Navy"
+    ],
+    "category": "Women",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 11,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/edits/7.jpg"
+  },
+  {
+    "id": "SS-222",
+    "name": "Lavender Pleated Midi Skirt",
+    "type": "Skirt",
+    "material": "Polyester crepe",
+    "price": 1199,
+    "original_price": 1599,
+    "description": "Fine pleats and a flat waistband create a clean midi silhouette.",
+    "colours": [
+      "Lavender",
+      "Black"
+    ],
+    "category": "Women",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 5,
+    "new_arrival": true,
+    "best_seller": true,
+    "image": "/assets/images/edits/8.jpg"
+  },
+  {
+    "id": "SS-223",
+    "name": "Teal Handloom Saree",
+    "type": "Saree",
+    "material": "Woven cotton",
+    "price": 2199,
+    "original_price": 2599,
+    "description": "A woven cotton saree with a contrasting border and unstitched blouse piece.",
+    "colours": [
+      "Teal",
+      "Maroon"
+    ],
+    "category": "Women",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 6,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/edits/9.jpg"
+  },
+  {
+    "id": "SS-224",
+    "name": "Ivory Anarkali Set",
+    "type": "Anarkali",
+    "material": "Cotton silk blend",
+    "price": 2499,
+    "original_price": 2899,
+    "description": "A flared Anarkali with a soft lining and a coordinating dupatta.",
+    "colours": [
+      "Ivory",
+      "Rose"
+    ],
+    "category": "Women",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 7,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/edits/10.jpg"
+  },
+  {
+    "id": "SS-225",
+    "name": "Cocoa Draped Palazzos",
+    "type": "Palazzo",
+    "material": "Viscose",
+    "price": 1099,
+    "original_price": 1499,
+    "description": "Wide-leg trousers with soft drape and an elasticated back waist.",
+    "colours": [
+      "Brown",
+      "Black"
+    ],
+    "category": "Women",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 8,
+    "new_arrival": false,
+    "best_seller": true,
+    "image": "/assets/images/edits/11.jpg"
+  },
+  {
+    "id": "SS-226",
+    "name": "Rose Tailored Waistcoat",
+    "type": "Waistcoat",
+    "material": "Linen-viscose blend",
+    "price": 1399,
+    "original_price": 1799,
+    "description": "A V-neck button-front waistcoat with a short, tailored fit.",
+    "colours": [
+      "Rose",
+      "Cream"
+    ],
+    "category": "Women",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 9,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/edits/12.jpg"
+  },
+  {
+    "id": "SS-321",
+    "name": "Playground Denim Dungarees",
+    "type": "Dungarees",
+    "material": "Stretch cotton denim",
+    "price": 1299,
+    "original_price": 1699,
+    "description": "Adjustable shoulder straps and a roomy bib pocket for everyday play.",
+    "colours": [
+      "Blue",
+      "Indigo"
+    ],
+    "category": "Kids",
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 10,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/edits/13.jpg"
+  },
+  {
+    "id": "SS-322",
+    "name": "Sunshine Hooded Raincoat",
+    "type": "Raincoat",
+    "material": "Water-resistant polyester",
+    "price": 1399,
+    "original_price": 1799,
+    "description": "A lightweight hooded shell with snap fastenings and a roomy fit.",
+    "colours": [
+      "Yellow",
+      "Blue"
+    ],
+    "category": "Kids",
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 11,
+    "new_arrival": true,
+    "best_seller": true,
+    "image": "/assets/images/edits/14.jpg"
+  },
+  {
+    "id": "SS-323",
+    "name": "Lavender Pocket Cardigan",
+    "type": "Cardigan",
+    "material": "Cotton-acrylic knit",
+    "price": 999,
+    "original_price": 1399,
+    "description": "A soft button-through knit with two front pockets.",
+    "colours": [
+      "Lavender",
+      "Cream"
+    ],
+    "category": "Kids",
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 5,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/edits/15.jpg"
+  },
+  {
+    "id": "SS-324",
+    "name": "Mint Cloud Pyjama Set",
+    "type": "Sleepwear",
+    "material": "Cotton jersey",
+    "price": 799,
+    "original_price": 1199,
+    "description": "A long-sleeved top and pull-on bottoms made from soft cotton jersey.",
+    "colours": [
+      "Mint",
+      "Blue"
+    ],
+    "category": "Kids",
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 6,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/edits/16.jpg"
+  },
+  {
+    "id": "SS-325",
+    "name": "Coral Festive Lehenga Set",
+    "type": "Lehenga",
+    "material": "Cotton blend with lining",
+    "price": 1799,
+    "original_price": 2199,
+    "description": "A lined skirt and matching top with a comfortable elasticated waist.",
+    "colours": [
+      "Coral",
+      "Pink"
+    ],
+    "category": "Kids",
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 7,
+    "new_arrival": false,
+    "best_seller": true,
+    "image": "/assets/images/edits/17.jpg"
+  },
+  {
+    "id": "SS-326",
+    "name": "Ocean Rash Guard Set",
+    "type": "Swimwear",
+    "material": "Nylon-elastane blend",
+    "price": 1199,
+    "original_price": 1599,
+    "description": "A stretch swim top and matching shorts for pool days.",
+    "colours": [
+      "Blue",
+      "Teal"
+    ],
+    "category": "Kids",
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 8,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/edits/18.jpg"
+  },
+  {
+    "id": "SS-127",
+    "name": "Stadium Rugby Shirt",
+    "type": "Rugby Shirt",
+    "material": "Cotton jersey",
+    "category": "Men",
+    "price": 899,
+    "original_price": 1249,
+    "description": "Stadium Rugby Shirt is made with cotton jersey and is part of the men collection.",
+    "colours": [
+      "Black",
+      "Cream"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 4,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/men/21.jpg"
+  },
+  {
+    "id": "SS-128",
+    "name": "Waffle Henley",
+    "type": "Henley",
+    "material": "Cotton waffle knit",
+    "category": "Men",
+    "price": 1036,
+    "original_price": 1486,
+    "description": "Waffle Henley is made with cotton waffle knit and is part of the men collection.",
+    "colours": [
+      "Navy",
+      "White"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 5,
+    "new_arrival": false,
+    "best_seller": true,
+    "image": "/assets/images/looks/men/22.jpg"
+  },
+  {
+    "id": "SS-129",
+    "name": "Resort Cuban Collar",
+    "type": "Cuban Collar Shirt",
+    "material": "Linen viscose",
+    "category": "Men",
+    "price": 1173,
+    "original_price": 1723,
+    "description": "Resort Cuban Collar is made with linen viscose and is part of the men collection.",
+    "colours": [
+      "Olive",
+      "Stone"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 6,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/men/23.jpg"
+  },
+  {
+    "id": "SS-130",
+    "name": "Retro Bowling Shirt",
+    "type": "Bowling Shirt",
+    "material": "Viscose twill",
+    "category": "Men",
+    "price": 1310,
+    "original_price": 1960,
+    "description": "Retro Bowling Shirt is made with viscose twill and is part of the men collection.",
+    "colours": [
+      "Rose",
+      "Blue"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 7,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/men/24.jpg"
+  },
+  {
+    "id": "SS-131",
+    "name": "Heat-Layer Thermal Top",
+    "type": "Thermal Top",
+    "material": "Brushed polyester",
+    "category": "Men",
+    "price": 1447,
+    "original_price": 1797,
+    "description": "Heat-Layer Thermal Top is made with brushed polyester and is part of the men collection.",
+    "colours": [
+      "Tan",
+      "Brown"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 8,
+    "new_arrival": false,
+    "best_seller": false,
+    "image": "/assets/images/looks/men/25.jpg"
+  },
+  {
+    "id": "SS-132",
+    "name": "Weekend Waffle Sweatshirt",
+    "type": "Sweatshirt",
+    "material": "Cotton waffle knit",
+    "category": "Men",
+    "price": 1584,
+    "original_price": 2034,
+    "description": "Weekend Waffle Sweatshirt is made with cotton waffle knit and is part of the men collection.",
+    "colours": [
+      "Black",
+      "Cream"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 9,
+    "new_arrival": true,
+    "best_seller": true,
+    "image": "/assets/images/looks/men/26.jpg"
+  },
+  {
+    "id": "SS-133",
+    "name": "Alpine Quarter Zip",
+    "type": "Quarter Zip",
+    "material": "Polar fleece",
+    "category": "Men",
+    "price": 1721,
+    "original_price": 2271,
+    "description": "Alpine Quarter Zip is made with polar fleece and is part of the men collection.",
+    "colours": [
+      "Navy",
+      "White"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 10,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/men/27.jpg"
+  },
+  {
+    "id": "SS-134",
+    "name": "Ribbed Mock Neck",
+    "type": "Mock Neck",
+    "material": "Merino blend",
+    "category": "Men",
+    "price": 1858,
+    "original_price": 2508,
+    "description": "Ribbed Mock Neck is made with merino blend and is part of the men collection.",
+    "colours": [
+      "Olive",
+      "Stone"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 11,
+    "new_arrival": false,
+    "best_seller": false,
+    "image": "/assets/images/looks/men/28.jpg"
+  },
+  {
+    "id": "SS-135",
+    "name": "Fisherman Cable Cardigan",
+    "type": "Cardigan",
+    "material": "Wool cotton blend",
+    "category": "Men",
+    "price": 1995,
+    "original_price": 2345,
+    "description": "Fisherman Cable Cardigan is made with wool cotton blend and is part of the men collection.",
+    "colours": [
+      "Rose",
+      "Blue"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 12,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/men/29.jpg"
+  },
+  {
+    "id": "SS-145",
+    "name": "Coastal Two-Piece Linen Suit",
+    "type": "Linen Suit",
+    "material": "Linen blend",
+    "category": "Men",
+    "price": 1965,
+    "original_price": 2515,
+    "description": "Coastal Two-Piece Linen Suit is made with linen blend and is part of the men collection.",
+    "colours": [
+      "Rose",
+      "Blue"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 4,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/men/39.jpg"
+  },
+  {
+    "id": "SS-146",
+    "name": "Black-Tie Tuxedo",
+    "type": "Tuxedo",
+    "material": "Wool blend",
+    "category": "Men",
+    "price": 2102,
+    "original_price": 2752,
+    "description": "Black-Tie Tuxedo is made with wool blend and is part of the men collection.",
+    "colours": [
+      "Tan",
+      "Brown"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 5,
+    "new_arrival": false,
+    "best_seller": false,
+    "image": "/assets/images/looks/men/40.jpg"
+  },
+  {
+    "id": "SS-147",
+    "name": "Workwear Carpenter Pants",
+    "type": "Carpenter Pants",
+    "material": "Cotton duck",
+    "category": "Men",
+    "price": 1239,
+    "original_price": 1589,
+    "description": "Workwear Carpenter Pants is made with cotton duck and is part of the men collection.",
+    "colours": [
+      "Black",
+      "Cream"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 6,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/men/41.jpg"
+  },
+  {
+    "id": "SS-148",
+    "name": "Chocolate Corduroy Pants",
+    "type": "Corduroy Pants",
+    "material": "Cotton corduroy",
+    "category": "Men",
+    "price": 1376,
+    "original_price": 1826,
+    "description": "Chocolate Corduroy Pants is made with cotton corduroy and is part of the men collection.",
+    "colours": [
+      "Navy",
+      "White"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 7,
+    "new_arrival": true,
+    "best_seller": true,
+    "image": "/assets/images/looks/men/42.jpg"
+  },
+  {
+    "id": "SS-149",
+    "name": "Breakwater Board Shorts",
+    "type": "Board Shorts",
+    "material": "Quick-dry polyester",
+    "category": "Men",
+    "price": 1513,
+    "original_price": 2063,
+    "description": "Breakwater Board Shorts is made with quick-dry polyester and is part of the men collection.",
+    "colours": [
+      "Olive",
+      "Stone"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 8,
+    "new_arrival": false,
+    "best_seller": false,
+    "image": "/assets/images/looks/men/43.jpg"
+  },
+  {
+    "id": "SS-150",
+    "name": "Tempo Running Tights",
+    "type": "Running Tights",
+    "material": "Nylon elastane",
+    "category": "Men",
+    "price": 1650,
+    "original_price": 2300,
+    "description": "Tempo Running Tights is made with nylon elastane and is part of the men collection.",
+    "colours": [
+      "Rose",
+      "Blue"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 9,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/men/44.jpg"
+  },
+  {
+    "id": "SS-151",
+    "name": "Breeze Linen Pyjamas",
+    "type": "Pyjamas",
+    "material": "Linen cotton",
+    "category": "Men",
+    "price": 1787,
+    "original_price": 2137,
+    "description": "Breeze Linen Pyjamas is made with linen cotton and is part of the men collection.",
+    "colours": [
+      "Tan",
+      "Brown"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 10,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/men/45.jpg"
+  },
+  {
+    "id": "SS-136",
+    "name": "Merino Knitted Vest",
+    "type": "Sweater Vest",
+    "material": "Merino wool",
+    "category": "Men",
+    "price": 932,
+    "original_price": 1382,
+    "description": "Merino Knitted Vest is made with merino wool and is part of the men collection.",
+    "colours": [
+      "Tan",
+      "Brown"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 4,
+    "new_arrival": true,
+    "best_seller": true,
+    "image": "/assets/images/looks/men/30.jpg"
+  },
+  {
+    "id": "SS-137",
+    "name": "Flight Satin Bomber",
+    "type": "Bomber Jacket",
+    "material": "Nylon satin",
+    "category": "Men",
+    "price": 1069,
+    "original_price": 1619,
+    "description": "Flight Satin Bomber is made with nylon satin and is part of the men collection.",
+    "colours": [
+      "Black",
+      "Cream"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 5,
+    "new_arrival": false,
+    "best_seller": false,
+    "image": "/assets/images/looks/men/31.jpg"
+  },
+  {
+    "id": "SS-138",
+    "name": "City Double-Breasted Trench",
+    "type": "Trench Coat",
+    "material": "Cotton gabardine",
+    "category": "Men",
+    "price": 1206,
+    "original_price": 1856,
+    "description": "City Double-Breasted Trench is made with cotton gabardine and is part of the men collection.",
+    "colours": [
+      "Navy",
+      "White"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 6,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/men/32.jpg"
+  },
+  {
+    "id": "SS-139",
+    "name": "Four-Pocket Field Jacket",
+    "type": "Field Jacket",
+    "material": "Canvas",
+    "category": "Men",
+    "price": 1343,
+    "original_price": 1693,
+    "description": "Four-Pocket Field Jacket is made with canvas and is part of the men collection.",
+    "colours": [
+      "Olive",
+      "Stone"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 7,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/men/33.jpg"
+  },
+  {
+    "id": "SS-140",
+    "name": "Asphalt Biker Jacket",
+    "type": "Biker Jacket",
+    "material": "Faux leather",
+    "category": "Men",
+    "price": 1480,
+    "original_price": 1930,
+    "description": "Asphalt Biker Jacket is made with faux leather and is part of the men collection.",
+    "colours": [
+      "Rose",
+      "Blue"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 8,
+    "new_arrival": false,
+    "best_seller": true,
+    "image": "/assets/images/looks/men/34.jpg"
+  },
+  {
+    "id": "SS-141",
+    "name": "Trackside Zip Jacket",
+    "type": "Track Jacket",
+    "material": "Recycled tricot",
+    "category": "Men",
+    "price": 1617,
+    "original_price": 2167,
+    "description": "Trackside Zip Jacket is made with recycled tricot and is part of the men collection.",
+    "colours": [
+      "Tan",
+      "Brown"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 9,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/men/35.jpg"
+  },
+  {
+    "id": "SS-142",
+    "name": "Midnight Silk Sherwani",
+    "type": "Sherwani",
+    "material": "Silk blend",
+    "category": "Men",
+    "price": 2754,
+    "original_price": 3404,
+    "description": "Midnight Silk Sherwani is made with silk blend and is part of the men collection.",
+    "colours": [
+      "Black",
+      "Cream"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 10,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/men/36.jpg"
+  },
+  {
+    "id": "SS-143",
+    "name": "Marigold Dhoti Set",
+    "type": "Dhoti Set",
+    "material": "Cotton silk",
+    "category": "Men",
+    "price": 2891,
+    "original_price": 3241,
+    "description": "Marigold Dhoti Set is made with cotton silk and is part of the men collection.",
+    "colours": [
+      "Navy",
+      "White"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 11,
+    "new_arrival": false,
+    "best_seller": false,
+    "image": "/assets/images/looks/men/37.jpg"
+  },
+  {
+    "id": "SS-144",
+    "name": "Heritage Bandhgala",
+    "type": "Bandhgala",
+    "material": "Wool blend",
+    "category": "Men",
+    "price": 3028,
+    "original_price": 3478,
+    "description": "Heritage Bandhgala is made with wool blend and is part of the men collection.",
+    "colours": [
+      "Olive",
+      "Stone"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 12,
+    "new_arrival": true,
+    "best_seller": true,
+    "image": "/assets/images/looks/men/38.jpg"
+  },
+  {
+    "id": "SS-227",
+    "name": "Dahlia Peplum Blouse",
+    "type": "Peplum Blouse",
+    "material": "Cotton poplin",
+    "category": "Women",
+    "price": 899,
+    "original_price": 1249,
+    "description": "Dahlia Peplum Blouse is made with cotton poplin and is part of the women collection.",
+    "colours": [
+      "Navy",
+      "White"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 4,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/women/21.jpg"
+  },
+  {
+    "id": "SS-228",
+    "name": "Pearl Satin Camisole",
+    "type": "Camisole",
+    "material": "Viscose satin",
+    "category": "Women",
+    "price": 1036,
+    "original_price": 1486,
+    "description": "Pearl Satin Camisole is made with viscose satin and is part of the women collection.",
+    "colours": [
+      "Olive",
+      "Stone"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 5,
+    "new_arrival": false,
+    "best_seller": true,
+    "image": "/assets/images/looks/women/22.jpg"
+  },
+  {
+    "id": "SS-229",
+    "name": "Second-Skin Bodysuit",
+    "type": "Bodysuit",
+    "material": "Modal elastane",
+    "category": "Women",
+    "price": 1173,
+    "original_price": 1723,
+    "description": "Second-Skin Bodysuit is made with modal elastane and is part of the women collection.",
+    "colours": [
+      "Rose",
+      "Blue"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 6,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/women/23.jpg"
+  },
+  {
+    "id": "SS-230",
+    "name": "Bloom Tie-Front Blouse",
+    "type": "Tie-Front Blouse",
+    "material": "Cotton voile",
+    "category": "Women",
+    "price": 1310,
+    "original_price": 1960,
+    "description": "Bloom Tie-Front Blouse is made with cotton voile and is part of the women collection.",
+    "colours": [
+      "Tan",
+      "Brown"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 7,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/women/24.jpg"
+  },
+  {
+    "id": "SS-231",
+    "name": "Jasmine Off-Shoulder Top",
+    "type": "Off-Shoulder Top",
+    "material": "Cotton jersey",
+    "category": "Women",
+    "price": 1447,
+    "original_price": 1797,
+    "description": "Jasmine Off-Shoulder Top is made with cotton jersey and is part of the women collection.",
+    "colours": [
+      "Black",
+      "Cream"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 8,
+    "new_arrival": false,
+    "best_seller": false,
+    "image": "/assets/images/looks/women/25.jpg"
+  },
+  {
+    "id": "SS-232",
+    "name": "Seaside Breton Knit",
+    "type": "Breton Knit",
+    "material": "Cotton knit",
+    "category": "Women",
+    "price": 1584,
+    "original_price": 2034,
+    "description": "Seaside Breton Knit is made with cotton knit and is part of the women collection.",
+    "colours": [
+      "Navy",
+      "White"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 9,
+    "new_arrival": true,
+    "best_seller": true,
+    "image": "/assets/images/looks/women/26.jpg"
+  },
+  {
+    "id": "SS-233",
+    "name": "Cloud Sweater Dress",
+    "type": "Sweater Dress",
+    "material": "Merino blend",
+    "category": "Women",
+    "price": 1721,
+    "original_price": 2271,
+    "description": "Cloud Sweater Dress is made with merino blend and is part of the women collection.",
+    "colours": [
+      "Olive",
+      "Stone"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 10,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/women/27.jpg"
+  },
+  {
+    "id": "SS-234",
+    "name": "Moonlight Slip Dress",
+    "type": "Slip Dress",
+    "material": "Viscose satin",
+    "category": "Women",
+    "price": 1858,
+    "original_price": 2508,
+    "description": "Moonlight Slip Dress is made with viscose satin and is part of the women collection.",
+    "colours": [
+      "Rose",
+      "Blue"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 11,
+    "new_arrival": false,
+    "best_seller": false,
+    "image": "/assets/images/looks/women/28.jpg"
+  },
+  {
+    "id": "SS-235",
+    "name": "Weekday Belted Shirt Dress",
+    "type": "Shirt Dress",
+    "material": "Cotton poplin",
+    "category": "Women",
+    "price": 1995,
+    "original_price": 2345,
+    "description": "Weekday Belted Shirt Dress is made with cotton poplin and is part of the women collection.",
+    "colours": [
+      "Tan",
+      "Brown"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 12,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/women/29.jpg"
+  },
+  {
+    "id": "SS-245",
+    "name": "Evening Cropped Bolero",
+    "type": "Bolero",
+    "material": "Viscose blend",
+    "category": "Women",
+    "price": 965,
+    "original_price": 1515,
+    "description": "Evening Cropped Bolero is made with viscose blend and is part of the women collection.",
+    "colours": [
+      "Tan",
+      "Brown"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 4,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/women/39.jpg"
+  },
+  {
+    "id": "SS-246",
+    "name": "Heather Cape Coat",
+    "type": "Cape Coat",
+    "material": "Wool blend",
+    "category": "Women",
+    "price": 1102,
+    "original_price": 1752,
+    "description": "Heather Cape Coat is made with wool blend and is part of the women collection.",
+    "colours": [
+      "Black",
+      "Cream"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 5,
+    "new_arrival": false,
+    "best_seller": false,
+    "image": "/assets/images/looks/women/40.jpg"
+  },
+  {
+    "id": "SS-247",
+    "name": "Lotus Salwar Kameez",
+    "type": "Salwar Kameez",
+    "material": "Cotton silk",
+    "category": "Women",
+    "price": 1239,
+    "original_price": 1589,
+    "description": "Lotus Salwar Kameez is made with cotton silk and is part of the women collection.",
+    "colours": [
+      "Navy",
+      "White"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 6,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/women/41.jpg"
+  },
+  {
+    "id": "SS-248",
+    "name": "Gulabi Sharara Set",
+    "type": "Sharara",
+    "material": "Georgette",
+    "category": "Women",
+    "price": 1376,
+    "original_price": 1826,
+    "description": "Gulabi Sharara Set is made with georgette and is part of the women collection.",
+    "colours": [
+      "Olive",
+      "Stone"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 7,
+    "new_arrival": true,
+    "best_seller": true,
+    "image": "/assets/images/looks/women/42.jpg"
+  },
+  {
+    "id": "SS-249",
+    "name": "Gold Vine Dupatta",
+    "type": "Dupatta",
+    "material": "Embroidered organza",
+    "category": "Women",
+    "price": 1513,
+    "original_price": 2063,
+    "description": "Gold Vine Dupatta is made with embroidered organza and is part of the women collection.",
+    "colours": [
+      "Rose",
+      "Blue"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 8,
+    "new_arrival": false,
+    "best_seller": false,
+    "image": "/assets/images/looks/women/43.jpg"
+  },
+  {
+    "id": "SS-250",
+    "name": "Jewel-Tone Lehenga",
+    "type": "Lehenga Choli",
+    "material": "Silk blend",
+    "category": "Women",
+    "price": 1650,
+    "original_price": 2300,
+    "description": "Jewel-Tone Lehenga is made with silk blend and is part of the women collection.",
+    "colours": [
+      "Tan",
+      "Brown"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 9,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/women/44.jpg"
+  },
+  {
+    "id": "SS-251",
+    "name": "Solstice Swim Cover-Up",
+    "type": "Swim Cover-Up",
+    "material": "Cotton gauze",
+    "category": "Women",
+    "price": 1787,
+    "original_price": 2137,
+    "description": "Solstice Swim Cover-Up is made with cotton gauze and is part of the women collection.",
+    "colours": [
+      "Black",
+      "Cream"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 10,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/women/45.jpg"
+  },
+  {
+    "id": "SS-236",
+    "name": "Garden Tiered Maxi",
+    "type": "Maxi Dress",
+    "material": "Cotton voile",
+    "category": "Women",
+    "price": 932,
+    "original_price": 1382,
+    "description": "Garden Tiered Maxi is made with cotton voile and is part of the women collection.",
+    "colours": [
+      "Black",
+      "Cream"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 4,
+    "new_arrival": true,
+    "best_seller": true,
+    "image": "/assets/images/looks/women/30.jpg"
+  },
+  {
+    "id": "SS-237",
+    "name": "Tulip A-Line Mini",
+    "type": "Mini Skirt",
+    "material": "Cotton twill",
+    "category": "Women",
+    "price": 1069,
+    "original_price": 1619,
+    "description": "Tulip A-Line Mini is made with cotton twill and is part of the women collection.",
+    "colours": [
+      "Navy",
+      "White"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 5,
+    "new_arrival": false,
+    "best_seller": false,
+    "image": "/assets/images/looks/women/31.jpg"
+  },
+  {
+    "id": "SS-238",
+    "name": "Indigo Denim Skirt",
+    "type": "Denim Skirt",
+    "material": "Cotton denim",
+    "category": "Women",
+    "price": 1206,
+    "original_price": 1856,
+    "description": "Indigo Denim Skirt is made with cotton denim and is part of the women collection.",
+    "colours": [
+      "Olive",
+      "Stone"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 6,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/women/32.jpg"
+  },
+  {
+    "id": "SS-239",
+    "name": "Studio Pencil Skirt",
+    "type": "Pencil Skirt",
+    "material": "Stretch twill",
+    "category": "Women",
+    "price": 1343,
+    "original_price": 1693,
+    "description": "Studio Pencil Skirt is made with stretch twill and is part of the women collection.",
+    "colours": [
+      "Rose",
+      "Blue"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 7,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/women/33.jpg"
+  },
+  {
+    "id": "SS-240",
+    "name": "Linen Resort Culottes",
+    "type": "Culottes",
+    "material": "Linen viscose",
+    "category": "Women",
+    "price": 1480,
+    "original_price": 1930,
+    "description": "Linen Resort Culottes is made with linen viscose and is part of the women collection.",
+    "colours": [
+      "Tan",
+      "Brown"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 8,
+    "new_arrival": false,
+    "best_seller": true,
+    "image": "/assets/images/looks/women/34.jpg"
+  },
+  {
+    "id": "SS-241",
+    "name": "Studio Flare Leggings",
+    "type": "Flare Leggings",
+    "material": "Nylon elastane",
+    "category": "Women",
+    "price": 1617,
+    "original_price": 2167,
+    "description": "Studio Flare Leggings is made with nylon elastane and is part of the women collection.",
+    "colours": [
+      "Black",
+      "Cream"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 9,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/women/35.jpg"
+  },
+  {
+    "id": "SS-242",
+    "name": "Cove Capri Trousers",
+    "type": "Capri Trousers",
+    "material": "Stretch cotton",
+    "category": "Women",
+    "price": 1754,
+    "original_price": 2404,
+    "description": "Cove Capri Trousers is made with stretch cotton and is part of the women collection.",
+    "colours": [
+      "Navy",
+      "White"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 10,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/women/36.jpg"
+  },
+  {
+    "id": "SS-243",
+    "name": "Sienna Paperbag Trousers",
+    "type": "Paperbag Trousers",
+    "material": "Lyocell twill",
+    "category": "Women",
+    "price": 1891,
+    "original_price": 2241,
+    "description": "Sienna Paperbag Trousers is made with lyocell twill and is part of the women collection.",
+    "colours": [
+      "Olive",
+      "Stone"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 11,
+    "new_arrival": false,
+    "best_seller": false,
+    "image": "/assets/images/looks/women/37.jpg"
+  },
+  {
+    "id": "SS-244",
+    "name": "Morninglight Knitted Shrug",
+    "type": "Shrug",
+    "material": "Cotton knit",
+    "category": "Women",
+    "price": 2028,
+    "original_price": 2478,
+    "description": "Morninglight Knitted Shrug is made with cotton knit and is part of the women collection.",
+    "colours": [
+      "Rose",
+      "Blue"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 12,
+    "new_arrival": true,
+    "best_seller": true,
+    "image": "/assets/images/looks/women/38.jpg"
+  },
+  {
+    "id": "SS-327",
+    "name": "Sunny Polo Romper",
+    "type": "Polo Romper",
+    "material": "Cotton pique",
+    "category": "Kids",
+    "price": 649,
+    "original_price": 999,
+    "description": "Sunny Polo Romper is made with cotton pique and is part of the kids collection.",
+    "colours": [
+      "Olive",
+      "Stone"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 4,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/kids/21.jpg"
+  },
+  {
+    "id": "SS-328",
+    "name": "Playstripe Coverall",
+    "type": "Coverall",
+    "material": "Cotton jersey",
+    "category": "Kids",
+    "price": 786,
+    "original_price": 1236,
+    "description": "Playstripe Coverall is made with cotton jersey and is part of the kids collection.",
+    "colours": [
+      "Rose",
+      "Blue"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 5,
+    "new_arrival": false,
+    "best_seller": true,
+    "image": "/assets/images/looks/kids/22.jpg"
+  },
+  {
+    "id": "SS-329",
+    "name": "Unicorn Cosy Onesie",
+    "type": "Onesie",
+    "material": "Microfleece",
+    "category": "Kids",
+    "price": 923,
+    "original_price": 1473,
+    "description": "Unicorn Cosy Onesie is made with microfleece and is part of the kids collection.",
+    "colours": [
+      "Tan",
+      "Brown"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 6,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/kids/23.jpg"
+  },
+  {
+    "id": "SS-330",
+    "name": "Safari Animal Tunic",
+    "type": "Printed Tunic",
+    "material": "Cotton voile",
+    "category": "Kids",
+    "price": 1060,
+    "original_price": 1710,
+    "description": "Safari Animal Tunic is made with cotton voile and is part of the kids collection.",
+    "colours": [
+      "Black",
+      "Cream"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 7,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/kids/24.jpg"
+  },
+  {
+    "id": "SS-331",
+    "name": "Petal Ruffle Blouse",
+    "type": "Ruffle Blouse",
+    "material": "Cotton poplin",
+    "category": "Kids",
+    "price": 1197,
+    "original_price": 1547,
+    "description": "Petal Ruffle Blouse is made with cotton poplin and is part of the kids collection.",
+    "colours": [
+      "Navy",
+      "White"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 8,
+    "new_arrival": false,
+    "best_seller": false,
+    "image": "/assets/images/looks/kids/25.jpg"
+  },
+  {
+    "id": "SS-332",
+    "name": "Berry Puff Sleeve Top",
+    "type": "Puff Sleeve Top",
+    "material": "Cotton jersey",
+    "category": "Kids",
+    "price": 1334,
+    "original_price": 1784,
+    "description": "Berry Puff Sleeve Top is made with cotton jersey and is part of the kids collection.",
+    "colours": [
+      "Olive",
+      "Stone"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 9,
+    "new_arrival": true,
+    "best_seller": true,
+    "image": "/assets/images/looks/kids/26.jpg"
+  },
+  {
+    "id": "SS-333",
+    "name": "Schoolday Pinafore",
+    "type": "Pinafore",
+    "material": "Poly-cotton twill",
+    "category": "Kids",
+    "price": 1471,
+    "original_price": 2021,
+    "description": "Schoolday Pinafore is made with poly-cotton twill and is part of the kids collection.",
+    "colours": [
+      "Rose",
+      "Blue"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 10,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/kids/27.jpg"
+  },
+  {
+    "id": "SS-334",
+    "name": "Seaside Sailor Dress",
+    "type": "Sailor Dress",
+    "material": "Cotton poplin",
+    "category": "Kids",
+    "price": 1608,
+    "original_price": 2258,
+    "description": "Seaside Sailor Dress is made with cotton poplin and is part of the kids collection.",
+    "colours": [
+      "Tan",
+      "Brown"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 11,
+    "new_arrival": false,
+    "best_seller": false,
+    "image": "/assets/images/looks/kids/28.jpg"
+  },
+  {
+    "id": "SS-335",
+    "name": "Starlight Sequin Frock",
+    "type": "Sequin Frock",
+    "material": "Mesh with cotton lining",
+    "category": "Kids",
+    "price": 1745,
+    "original_price": 2095,
+    "description": "Starlight Sequin Frock is made with mesh with cotton lining and is part of the kids collection.",
+    "colours": [
+      "Black",
+      "Cream"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 12,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/kids/29.jpg"
+  },
+  {
+    "id": "SS-345",
+    "name": "Trail Softshell Jacket",
+    "type": "Softshell Jacket",
+    "material": "Stretch polyester",
+    "category": "Kids",
+    "price": 715,
+    "original_price": 1265,
+    "description": "Trail Softshell Jacket is made with stretch polyester and is part of the kids collection.",
+    "colours": [
+      "Black",
+      "Cream"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 4,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/kids/39.jpg"
+  },
+  {
+    "id": "SS-346",
+    "name": "Snowday Ski Bibs",
+    "type": "Ski Bibs",
+    "material": "Insulated polyester",
+    "category": "Kids",
+    "price": 852,
+    "original_price": 1502,
+    "description": "Snowday Ski Bibs is made with insulated polyester and is part of the kids collection.",
+    "colours": [
+      "Navy",
+      "White"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 5,
+    "new_arrival": false,
+    "best_seller": false,
+    "image": "/assets/images/looks/kids/40.jpg"
+  },
+  {
+    "id": "SS-347",
+    "name": "Twirl Dance Leotard",
+    "type": "Leotard",
+    "material": "Nylon elastane",
+    "category": "Kids",
+    "price": 989,
+    "original_price": 1339,
+    "description": "Twirl Dance Leotard is made with nylon elastane and is part of the kids collection.",
+    "colours": [
+      "Olive",
+      "Stone"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 6,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/kids/41.jpg"
+  },
+  {
+    "id": "SS-348",
+    "name": "Lightning Sports Jersey",
+    "type": "Sports Jersey",
+    "material": "Breathable mesh",
+    "category": "Kids",
+    "price": 1126,
+    "original_price": 1576,
+    "description": "Lightning Sports Jersey is made with breathable mesh and is part of the kids collection.",
+    "colours": [
+      "Rose",
+      "Blue"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 7,
+    "new_arrival": true,
+    "best_seller": true,
+    "image": "/assets/images/looks/kids/42.jpg"
+  },
+  {
+    "id": "SS-349",
+    "name": "Mini Striker Football Kit",
+    "type": "Football Kit",
+    "material": "Recycled polyester",
+    "category": "Kids",
+    "price": 1263,
+    "original_price": 1813,
+    "description": "Mini Striker Football Kit is made with recycled polyester and is part of the kids collection.",
+    "colours": [
+      "Tan",
+      "Brown"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 8,
+    "new_arrival": false,
+    "best_seller": false,
+    "image": "/assets/images/looks/kids/43.jpg"
+  },
+  {
+    "id": "SS-350",
+    "name": "Kesar Dhoti Kurta",
+    "type": "Dhoti Kurta",
+    "material": "Cotton silk",
+    "category": "Kids",
+    "price": 1400,
+    "original_price": 2050,
+    "description": "Kesar Dhoti Kurta is made with cotton silk and is part of the kids collection.",
+    "colours": [
+      "Black",
+      "Cream"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 9,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/kids/44.jpg"
+  },
+  {
+    "id": "SS-351",
+    "name": "Royal Mini Sherwani",
+    "type": "Kids Sherwani",
+    "material": "Brocade blend",
+    "category": "Kids",
+    "price": 1537,
+    "original_price": 1887,
+    "description": "Royal Mini Sherwani is made with brocade blend and is part of the kids collection.",
+    "colours": [
+      "Navy",
+      "White"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 10,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/kids/45.jpg"
+  },
+  {
+    "id": "SS-336",
+    "name": "Playground Cotton Skort",
+    "type": "Skort",
+    "material": "Cotton twill",
+    "category": "Kids",
+    "price": 682,
+    "original_price": 1132,
+    "description": "Playground Cotton Skort is made with cotton twill and is part of the kids collection.",
+    "colours": [
+      "Navy",
+      "White"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 4,
+    "new_arrival": true,
+    "best_seller": true,
+    "image": "/assets/images/looks/kids/30.jpg"
+  },
+  {
+    "id": "SS-337",
+    "name": "Rainbow Jersey Leggings",
+    "type": "Jersey Leggings",
+    "material": "Cotton elastane",
+    "category": "Kids",
+    "price": 819,
+    "original_price": 1369,
+    "description": "Rainbow Jersey Leggings is made with cotton elastane and is part of the kids collection.",
+    "colours": [
+      "Olive",
+      "Stone"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 5,
+    "new_arrival": false,
+    "best_seller": false,
+    "image": "/assets/images/looks/kids/31.jpg"
+  },
+  {
+    "id": "SS-338",
+    "name": "Sprint Cycling Shorts",
+    "type": "Cycling Shorts",
+    "material": "Stretch jersey",
+    "category": "Kids",
+    "price": 956,
+    "original_price": 1606,
+    "description": "Sprint Cycling Shorts is made with stretch jersey and is part of the kids collection.",
+    "colours": [
+      "Rose",
+      "Blue"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 6,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/kids/32.jpg"
+  },
+  {
+    "id": "SS-339",
+    "name": "Explorer Cargo Shorts",
+    "type": "Cargo Shorts",
+    "material": "Cotton ripstop",
+    "category": "Kids",
+    "price": 1093,
+    "original_price": 1443,
+    "description": "Explorer Cargo Shorts is made with cotton ripstop and is part of the kids collection.",
+    "colours": [
+      "Tan",
+      "Brown"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 7,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/kids/33.jpg"
+  },
+  {
+    "id": "SS-340",
+    "name": "Splash Drawstring Shorts",
+    "type": "Drawstring Shorts",
+    "material": "Quick-dry polyester",
+    "category": "Kids",
+    "price": 1230,
+    "original_price": 1680,
+    "description": "Splash Drawstring Shorts is made with quick-dry polyester and is part of the kids collection.",
+    "colours": [
+      "Black",
+      "Cream"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 8,
+    "new_arrival": false,
+    "best_seller": true,
+    "image": "/assets/images/looks/kids/34.jpg"
+  },
+  {
+    "id": "SS-341",
+    "name": "Classroom V-Neck Sweater",
+    "type": "School Sweater",
+    "material": "Cotton acrylic knit",
+    "category": "Kids",
+    "price": 1367,
+    "original_price": 1917,
+    "description": "Classroom V-Neck Sweater is made with cotton acrylic knit and is part of the kids collection.",
+    "colours": [
+      "Navy",
+      "White"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 9,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/kids/35.jpg"
+  },
+  {
+    "id": "SS-342",
+    "name": "Woodland Fleece Vest",
+    "type": "Fleece Vest",
+    "material": "Recycled fleece",
+    "category": "Kids",
+    "price": 1504,
+    "original_price": 2154,
+    "description": "Woodland Fleece Vest is made with recycled fleece and is part of the kids collection.",
+    "colours": [
+      "Olive",
+      "Stone"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 10,
+    "new_arrival": true,
+    "best_seller": false,
+    "image": "/assets/images/looks/kids/36.jpg"
+  },
+  {
+    "id": "SS-343",
+    "name": "Bear Hug Teddy Coat",
+    "type": "Teddy Coat",
+    "material": "Sherpa fleece",
+    "category": "Kids",
+    "price": 1641,
+    "original_price": 1991,
+    "description": "Bear Hug Teddy Coat is made with sherpa fleece and is part of the kids collection.",
+    "colours": [
+      "Rose",
+      "Blue"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 11,
+    "new_arrival": false,
+    "best_seller": false,
+    "image": "/assets/images/looks/kids/37.jpg"
+  },
+  {
+    "id": "SS-344",
+    "name": "Kite Popover Windbreaker",
+    "type": "Windbreaker",
+    "material": "Ripstop nylon",
+    "category": "Kids",
+    "price": 1778,
+    "original_price": 2228,
+    "description": "Kite Popover Windbreaker is made with ripstop nylon and is part of the kids collection.",
+    "colours": [
+      "Tan",
+      "Brown"
+    ],
+    "sizes": [
+      "4–5Y",
+      "6–7Y",
+      "8–9Y",
+      "10–11Y"
+    ],
+    "stock": 12,
+    "new_arrival": true,
+    "best_seller": true,
+    "image": "/assets/images/looks/kids/38.jpg"
+  }
+]
